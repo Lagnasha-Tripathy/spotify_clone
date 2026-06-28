@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="./assets/logo.png" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet" />
+  <title>Spotify Web Player</title>
+</head>
+
+<body>
+  <div class="main">
+
+    <!-- ===== SIDEBAR ===== -->
+    <div class="sidebar">
+
+      <!-- Navigation -->
+      <div class="nav">
+        <div class="nav-option" style="opacity:1">
+          <i class="fa-solid fa-house"></i>
+          <a href="#">Home</a>
+        </div>
+        <div class="nav-option">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <a href="#">Search</a>
+        </div>
+      </div>
+
+      <!-- Library -->
+      <div class="library">
+        <div class="options">
+          <div class="lib-options nav-option" style="opacity:1">
+            <img src="./assets/library_icon.png" alt="library icon" />
+            <a href="#">Your Library</a>
+          </div>
+          <div class="icons">
+            <i class="fa-solid fa-plus"></i>
+            <i class="fa-solid fa-angle-right"></i>
+          </div>
+        </div>
+
+        <div class="lib-box">
+          <div class="box">
+            <p class="box-p1">Create your first playlist</p>
+            <p class="box-p2">It's easy, we'll help you</p>
+            <button class="badge">Create playlist</button>
+          </div>
+          <div class="box">
+            <p class="box-p1">Let's find some podcasts to follow</p>
+            <p class="box-p2">We'll keep you updated on new episodes</p>
+            <button class="badge">Browse podcasts</button>
+          </div>
+        </div>
+
+        <div class="legal">
+          <a href="#">Legal</a>
+          <a href="#">Safety &amp; Privacy Center</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Cookies</a>
+          <a href="#">About Ads</a>
+          <a href="#">Accessibility</a>
+        </div>
+        <p class="cookies-txt">&copy; 2024 Spotify AB</p>
+      </div>
+    </div><!-- /sidebar -->
+
+    <!-- ===== MAIN CONTENT ===== -->
+    <div class="main-content">
+
+      <!-- Sticky nav -->
+      <div class="sticky-nav">
+        <div class="nav-icons">
+          <img src="./assets/backward_icon.png" class="nav-arrow-img" alt="back" />
+          <img src="./assets/forward_icon.png" class="nav-arrow-img" alt="forward" />
+        </div>
+        <div class="sticky-right">
+          <a href="#" class="explore-premium">Explore Premium</a>
+          <a href="#" class="install-app"><i class="fa-solid fa-arrow-down"></i> Install App</a>
+          <div class="profile-icon">
+            <i class="fa-solid fa-user"></i>
+          </div>
+        </div>
+      </div>
+
+      <!-- Recently Played pill-cards -->
+      <div class="content-section">
+        <div class="recently-played">
+          <div class="card-row">
+            <div class="card-pill">
+              <img src="./assets/card1img.jpeg" alt="card 1" />
+              <span>Peaceful Piano</span>
+            </div>
+            <div class="card-pill">
+              <img src="./assets/card2img.jpeg" alt="card 2" />
+              <span>Today's Top Hits</span>
+            </div>
+            <div class="card-pill">
+              <img src="./assets/card3img.jpeg" alt="card 3" />
+              <span>Chill Hits</span>
+            </div>
+            <div class="card-pill">
+              <img src="./assets/card4img.jpeg" alt="card 4" />
+              <span>Lo-Fi Beats</span>
+            </div>
+          </div>
+          <div class="card-row">
+            <div class="card-pill">
+              <img src="./assets/card5img.jpeg" alt="card 5" />
+              <span>Bollywood Butter</span>
+            </div>
+            <div class="card-pill">
+              <img src="./assets/card6img.jpeg" alt="card 6" />
+              <span>India's Top 50</span>
+            </div>
+            <div class="card-pill">
+              <img src="./assets/card1img.jpeg" alt="card 7" />
+              <span>Global Top 50</span>
+            </div>
+            <div class="card-pill">
+              <img src="./assets/card2img.jpeg" alt="card 8" />
+              <span>Liked Songs</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Featured Charts -->
+      <div class="content-section">
+        <div class="section-header">
+          <h2>Featured Charts</h2>
+          <a href="#" class="show-all">Show all</a>
+        </div>
+        <div class="cards-grid">
+          <div class="music-card">
+            <div class="card-img-wrap">
+              <img class="card-img" src="./assets/card1img.jpeg" alt="chart 1" />
+              <button class="play-btn"><i class="fa-solid fa-play"></i></button>
+            </div>
+            <p class="card-title">Top 50 - Global</p>
+            <p class="card-desc">Your weekly update of the most played tracks right now - Global.</p>
+          </div>
+          <div class="music-card">
+            <div class="card-img-wrap">
+              <img class="card-img" src="./assets/card2img.jpeg" alt="chart 2" />
+              <button class="play-btn"><i class="fa-solid fa-play"></i></button>
+            </div>
+            <p class="card-title">Top 50 - India</p>
+            <p class="card-desc">Your weekly update of the most played tracks right now - India.</p>
+          </div>
+          <div class="music-card">
+            <div class="card-img-wrap">
+              <img class="card-img" src="./assets/card3img.jpeg" alt="chart 3" />
+              <button class="play-btn"><i class="fa-solid fa-play"></i></button>
+            </div>
+            <p class="card-title">Viral 50 - Global</p>
+            <p class="card-desc">Your daily update of the most viral tracks right now - Global.</p>
+          </div>
+          <div class="music-card">
+            <div class="card-img-wrap">
+              <img class="card-img" src="./assets/card4img.jpeg" alt="chart 4" />
+              <button class="play-btn"><i class="fa-solid fa-play"></i></button>
+            </div>
+            <p class="card-title">Viral 50 - India</p>
+            <p class="card-desc">Your daily update of the most viral tracks right now - India.</p>
+          </div>
+          <div class="music-card">
+            <div class="card-img-wrap">
+              <img class="card-img" src="./assets/card5img.jpeg" alt="chart 5" />
+              <button class="play-btn"><i class="fa-solid fa-play"></i></button>
+            </div>
+            <p class="card-title">New Music Friday</p>
+            <p class="card-desc">The best new music, every Friday.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Featured Albums -->
+      <div class="content-section">
+        <div class="section-header">
+          <h2>Featured Albums &amp; Singles</h2>
+          <a href="#" class="show-all">Show all</a>
+        </div>
+        <div class="cards-grid">
+          <div class="music-card">
+            <div class="card-img-wrap">
+              <img class="card-img" src="./assets/card6img.jpeg" alt="album 1" />
+              <button class="play-btn"><i class="fa-solid fa-play"></i></button>
+            </div>
+            <p class="card-title">Shape of You</p>
+            <p class="card-desc">Ed Sheeran</p>
+          </div>
+          <div class="music-card">
+            <div class="card-img-wrap">
+              <img class="card-img" src="./assets/card5img.jpeg" alt="album 2" />
+              <button class="play-btn"><i class="fa-solid fa-play"></i></button>
+            </div>
+            <p class="card-title">Blinding Lights</p>
+            <p class="card-desc">The Weeknd</p>
+          </div>
+          <div class="music-card">
+            <div class="card-img-wrap">
+              <img class="card-img" src="./assets/card4img.jpeg" alt="album 3" />
+              <button class="play-btn"><i class="fa-solid fa-play"></i></button>
+            </div>
+            <p class="card-title">Levitating</p>
+            <p class="card-desc">Dua Lipa</p>
+          </div>
+          <div class="music-card">
+            <div class="card-img-wrap">
+              <img class="card-img" src="./assets/card3img.jpeg" alt="album 4" />
+              <button class="play-btn"><i class="fa-solid fa-play"></i></button>
+            </div>
+            <p class="card-title">Peaches</p>
+            <p class="card-desc">Justin Bieber</p>
+          </div>
+          <div class="music-card">
+            <div class="card-img-wrap">
+              <img class="card-img" src="./assets/card2img.jpeg" alt="album 5" />
+              <button class="play-btn"><i class="fa-solid fa-play"></i></button>
+            </div>
+            <p class="card-title">good 4 u</p>
+            <p class="card-desc">Olivia Rodrigo</p>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /main-content -->
+
+  </div><!-- /main -->
+
+  <!-- ===== MUSIC PLAYER ===== -->
+  <div class="music-player">
+    <!-- Left: song info -->
+    <div class="player-left">
+      <img src="./assets/card1img.jpeg" class="song-cover" alt="now playing" />
+      <div class="song-info">
+        <p class="song-title">Song Title</p>
+        <p class="song-artist">Artist Name</p>
+      </div>
+      <i class="fa-regular fa-heart player-icon"></i>
+      <i class="fa-solid fa-up-right-and-down-left-from-center player-icon" style="font-size:0.75rem;"></i>
+    </div>
+
+    <!-- Center: controls -->
+    <div class="player-center">
+      <div class="player-controls">
+        <img src="./assets/player_icon1.png" class="ctrl-img" alt="shuffle" />
+        <img src="./assets/player_icon2.png" class="ctrl-img" alt="prev" />
+        <img src="./assets/player_icon3.png" class="ctrl-img play-main" alt="play" />
+        <img src="./assets/player_icon4.png" class="ctrl-img" alt="next" />
+        <img src="./assets/player_icon5.png" class="ctrl-img" alt="repeat" />
+      </div>
+      <div class="progress-bar-wrap">
+        <span class="time">0:00</span>
+        <div class="progress-bar">
+          <div class="progress-fill" style="width:30%;"></div>
+        </div>
+        <span class="time">3:45</span>
+      </div>
+    </div>
+
+    <!-- Right: volume -->
+    <div class="player-right">
+      <i class="fa-solid fa-list-ul player-icon"></i>
+      <i class="fa-solid fa-computer player-icon"></i>
+      <i class="fa-solid fa-volume-high player-icon"></i>
+      <div class="volume-bar">
+        <div class="volume-fill" style="width:65%;"></div>
+      </div>
+      <i class="fa-solid fa-maximize player-icon" style="font-size:0.75rem;"></i>
+    </div>
+  </div>
+
+</body>
+</html>
