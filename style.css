@@ -501,7 +501,7 @@ a {
 
 .player-icon {
   font-size: 0.95rem;
-  color: #a7a7a7;
+  color: white;
   cursor: pointer;
   transition: color 0.12s;
 }
